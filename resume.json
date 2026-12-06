@@ -72,7 +72,7 @@
         },
         {
             "skill_name": "基础设施",
-            "skill_desc": "Linux / Docker / systemd / HAProxy / Cloudflare 通配证书 / 飞书开放平台；运维实验室对外服务"
+            "skill_desc": "Linux / Docker / systemd / HAProxy / Cloudflare 通配证书 / 飞书开放平台；运维研究所对外服务"
         }
     ],
     "projectList": [
@@ -94,14 +94,14 @@
             "project_name": "DeepSeek Harness 插件生态",
             "project_role": "开源作者",
             "project_time": "2026 — 至今",
-            "project_desc": "三个开源插件，解决插件更新、原生音视频理解与插件发现。",
-            "project_content": "dsh-plugin-autoupdate（供应链感知更新、apply 前快照、可回滚）、dsh-gemini-av（原生音视频）、awesome-dsh-plugins（去噪注册表）。"
+            "project_desc": "五个开源插件：供应链感知自动更新、长会话离屏渲染优化、OmniRoute 模型管理、配置包导入导出、开机自启。",
+            "project_content": "dsh-plugin-autoupdate（供应链感知更新、apply 前快照、可回滚）、dsh-chat-offscreen（长会话离屏渲染）、dsh-omniroute-models（模型管理）、dsh-pack-maker（配置包导入导出）、dsh-autostart（开机自启）。"
         },
         {
             "project_name": "个人 AI Agent 生态",
             "project_role": "独立搭建与运维",
             "project_time": "2025 — 至今",
-            "project_desc": "以 Hermes Agent 与 OpenClaw 为核心的工作台，沉淀 100+ Skills。",
+            "project_desc": "以 Hermes 与 OpenClaw 为核心的 AI 助手「舰队」，沉淀 238 个 Skills。",
             "project_content": "cron 调度、跨会话记忆、跨 CLI / 飞书 / Telegram 接入，配套健康检查与工作区清理脚本。"
         }
     ],
