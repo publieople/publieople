@@ -17,7 +17,7 @@
   <a href="https://blog.for-people.cn/">博客</a> ·
   <a href="https://www.for-people.cn/resume/">在线简历</a> ·
   <a href="https://space.bilibili.com/324858924">B站</a> ·
-  <a href="mailto:publieople@outlook.com">Email</a>
+  <a href="mailto:z2631792752@gmail.com">Email</a>
 </p>
 
 ---
