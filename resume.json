@@ -6,7 +6,7 @@
         "skillList": "个人技能",
         "awardList": "竞赛获奖",
         "workList": "个人作品",
-        "aboutme": "个人评价"
+        "aboutme": "一句话"
     },
     "avatar": {
         "src": "",
@@ -18,7 +18,7 @@
         "mobile": "14759026314",
         "github": "https://github.com/publieople",
         "zhihu": "https://www.zhihu.com/people/2631792752",
-        "positionTitle": "AI 应用工程 · 部门技术负责人（31 人 / 4 组）",
+        "positionTitle": "AI 应用工程 · 部门技术负责人（31 人）",
         "workExpYear": ""
     },
     "educationList": [
@@ -28,7 +28,7 @@
                 "至今"
             ],
             "school": "上海中侨职业技术大学",
-            "major": "人工智能（主修：机器学习、深度学习、计算机视觉、自然语言处理、数据结构与算法）",
+            "major": "人工智能",
             "academic_degree": "本科"
         }
     ],
@@ -46,20 +46,8 @@
             "award_time": "2026"
         },
         {
-            "award_info": "中青杯全国大学生数学建模 — 二等奖",
-            "award_time": "2025"
-        },
-        {
-            "award_info": "五一数学建模竞赛 — 二等奖",
-            "award_time": "2025"
-        },
-        {
-            "award_info": "数维杯数学建模竞赛 — 三等奖",
-            "award_time": "2025"
-        },
-        {
-            "award_info": "工行杯金融科技创新大赛 — 三等奖",
-            "award_time": "2024"
+            "award_info": "中青杯二等 · 五一建模二等 · 数维杯三等 · 工行杯三等",
+            "award_time": "2024-2025"
         }
     ],
     "workExpList": [
@@ -70,25 +58,21 @@
                 "2024",
                 "至今"
             ],
-            "work_desc": "• 管理 4×A10 GPU 推理集群，部署 ComfyUI / Ollama / vLLM，支撑 LLM + TTS + ASR 多模态推理与前端交互的全链路交付\n• 组建并管理 4 个方向组（Agent / ComfyUI / 服务器 / 知识库）共 31 人，负责分工、周任务设计与验收\n• 主导自研部门任务看板：飞书鉴权、AI 初审（MiniMax 优先、DeepSeek 兜底）、值班签到与按人逾期判定\n• 设计七周梯次课程（终端配置 → Linux / SSH → Web 全栈），配套任务规范与脚本自检，沉淀为部门知识库\n• 运维实验室服务器与对外服务：ComfyUI systemd 托管、OpenList 文件服务、HAProxy 首字节分流与 Cloudflare 通配证书"
+            "work_desc": "• 带 4 个方向组（Agent / ComfyUI / 服务器 / 知识库）共 31 人，定分工、周任务与验收标准\n• 管 4×A10 推理集群，部署 ComfyUI / Ollama / vLLM，支撑 LLM + TTS + ASR 全链路\n• 自研部门任务看板：飞书鉴权、AI 初审、值班签到与按人逾期判定"
         }
     ],
     "skillList": [
         {
             "skill_name": "AI 工程",
-            "skill_desc": "Agent 编排（Hermes / OpenClaw）、多模型接入与降级（MiniMax → DeepSeek）、推理部署（Ollama / vLLM / ComfyUI）、DeepSeek Harness 插件开发；落地过 4×A10 集群与部门级 Agent 流水线"
+            "skill_desc": "Agent 编排（Hermes / OpenClaw）· 多模型接入与降级 · 推理部署（Ollama / vLLM / ComfyUI）；落地过 4×A10 集群"
         },
         {
-            "skill_name": "全栈前端",
-            "skill_desc": "Next.js 16 / React 19 / TypeScript / Tailwind v4 / Swiper / Vue / shadcn-ui / Magic UI；交付过个人主页改版与部门任务看板"
+            "skill_name": "全栈交付",
+            "skill_desc": "Next.js 16 / React 19 / TypeScript / Tailwind / Vue；独立交付个人主页改版与部门任务看板"
         },
         {
-            "skill_name": "基础设施与运维",
-            "skill_desc": "Linux（Ubuntu / Arch）、Docker、systemd、HAProxy、Cloudflare DNS-01 通配证书、Tailscale、飞书开放平台；日常运维实验室服务器与内网服务"
-        },
-        {
-            "skill_name": "知识管理与技术写作",
-            "skill_desc": "Notion API 集成与 NotionNext 博客（26 篇）、部门知识库与任务规范（任务描述管验收、prompt 指挥 Agent 的学习闭环）"
+            "skill_name": "基础设施",
+            "skill_desc": "Linux / Docker / systemd / HAProxy / Cloudflare 通配证书 / 飞书开放平台；运维实验室对外服务"
         }
     ],
     "projectList": [
@@ -96,41 +80,34 @@
             "project_name": "部门任务看板",
             "project_role": "主导设计与开发",
             "project_time": "2025 — 至今",
-            "project_desc": "面向 31 人、4 个方向组的任务流转系统，替代微信群派活，把提交、审核、逾期与值班收敛到一个看板。",
-            "project_content": "飞书鉴权与成员同步；AI 初审按 MiniMax 优先、DeepSeek 兜底，成员可 30 分钟冷却重跑；值班签到与按人逾期判定（个人截止 = max(任务截止, 加入日 + 7 天)）；附件存储路径校验、AI 预检视图与统计页。"
+            "project_desc": "31 人、4 个方向组的任务流转系统，替代微信群派活。",
+            "project_content": "飞书鉴权与成员同步、AI 初审（MiniMax 优先、DeepSeek 兜底）、值班签到、按人逾期判定；周任务已全部走看板。"
         },
         {
             "project_name": "个人主页与博客自动化",
             "project_role": "设计 / 开发 / 运维",
             "project_time": "2026",
-            "project_desc": "Next.js 16 静态站，六屏整页分页，博客卡片随发布自动更新。",
-            "project_content": "Swiper 纵向分页（滚轮一格一屏、手机与矮屏回落吸附布局）；液态 CTA（画布光雾、主题化焦点环）；Magic UI FlickeringGrid 背景；构建期抓 RSS 与 og:image 生成博客卡片，部署加每日 cron 刷新。"
+            "project_desc": "六屏整页分页的静态站，博客卡片随发布自动更新。",
+            "project_content": "Swiper 一屏一页（手机回落吸附）、液态 CTA、FlickeringGrid 背景；构建期抓 RSS 与 og:image，部署每日 cron 刷新。"
         },
         {
             "project_name": "DeepSeek Harness 插件生态",
             "project_role": "开源作者",
             "project_time": "2026 — 至今",
-            "project_desc": "围绕 DSH 的插件合集与去噪注册表，解决自动更新、原生音视频理解与插件发现三个问题。",
-            "project_content": "dsh-plugin-autoupdate：供应链感知的插件更新器（只升 release 放行的版本、apply 前自动快照、可回滚）；dsh-gemini-av：原生音视频理解工具；awesome-dsh-plugins：开放数据、可筛选的插件注册表。"
+            "project_desc": "三个开源插件，解决插件更新、原生音视频理解与插件发现。",
+            "project_content": "dsh-plugin-autoupdate（供应链感知更新、apply 前快照、可回滚）、dsh-gemini-av（原生音视频）、awesome-dsh-plugins（去噪注册表）。"
         },
         {
-            "project_name": "个人 AI Agent 生态系统",
+            "project_name": "个人 AI Agent 生态",
             "project_role": "独立搭建与运维",
             "project_time": "2025 — 至今",
-            "project_desc": "以 Hermes Agent 与 OpenClaw 为核心的 AI 工作台，跨 CLI / 飞书 / Telegram，沉淀 100+ Skills。",
-            "project_content": "Hermes Agent 配置（cron 调度、Skills 模块管理、跨会话记忆）；OpenClaw 多通道接入；自动化运维脚本（健康检查、工作区清理、记忆维护）；Skills 模块沉淀与复用。"
-        },
-        {
-            "project_name": "人工智能学习小组",
-            "project_role": "组织者 / 主要开发",
-            "project_time": "2024 — 至今",
-            "project_desc": "组织 AI 书籍研读与分享，用 Coze 搭「西瓜书阅读助手」辅助学习。",
-            "project_content": "策划并组织人工智能书籍研读会；Coze 平台搭建阅读助手智能体；组织成员参与多项竞赛并推进协作分工。"
+            "project_desc": "以 Hermes Agent 与 OpenClaw 为核心的工作台，沉淀 100+ Skills。",
+            "project_content": "cron 调度、跨会话记忆、跨 CLI / 飞书 / Telegram 接入，配套健康检查与工作区清理脚本。"
         }
     ],
     "workList": [],
     "aboutme": {
-        "aboutme_desc": "带 31 人技术团队，能把一件事从 4×A10 集群上的模型服务一路交付到前端页面。习惯把过程写成规范、脚本与教程，让下一个人不用重新踩坑。做过的系统都在真实使用：部门任务看板、个人主页与博客、开源插件。\n"
+        "aboutme_desc": "带 31 人、4 个方向组，能把 4×A10 集群上的模型服务一路交付到前端页面。在做的三件事：部门任务看板、个人主页与博客自动化、DeepSeek Harness 开源插件。"
     },
     "theme": {
         "color": "#2f5785",
