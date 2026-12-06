@@ -18,12 +18,15 @@
         "mobile": "14759026314",
         "github": "https://github.com/publieople",
         "zhihu": "https://www.zhihu.com/people/2631792752",
-        "positionTitle": "AI 工具链开发与智能体应用 · 自动化效率工程师",
+        "positionTitle": "AI 应用工程 · 部门技术负责人（31 人 / 4 组）",
         "workExpYear": ""
     },
     "educationList": [
         {
-            "edu_time": ["2024", "至今"],
+            "edu_time": [
+                "2024",
+                "至今"
+            ],
             "school": "上海中侨职业技术大学",
             "major": "人工智能（主修：机器学习、深度学习、计算机视觉、自然语言处理、数据结构与算法）",
             "academic_degree": "本科"
@@ -31,8 +34,16 @@
     ],
     "awardList": [
         {
-            "award_info": "数维杯数学建模竞赛 — 三等奖",
-            "award_time": "2025"
+            "award_info": "上海市大学生计算机应用能力大赛（第十八届）— 三等奖",
+            "award_time": "2026"
+        },
+        {
+            "award_info": "上海市职业院校学生技能大赛 · 人工智能赛道本科组 — 二等奖",
+            "award_time": "2026"
+        },
+        {
+            "award_info": "MCM/ICM 美国大学生数学建模竞赛 — 成功参与奖",
+            "award_time": "2026"
         },
         {
             "award_info": "中青杯全国大学生数学建模 — 二等奖",
@@ -43,69 +54,83 @@
             "award_time": "2025"
         },
         {
+            "award_info": "数维杯数学建模竞赛 — 三等奖",
+            "award_time": "2025"
+        },
+        {
             "award_info": "工行杯金融科技创新大赛 — 三等奖",
             "award_time": "2024"
         }
     ],
     "workExpList": [
         {
-            "company_name": "上海中侨职业技术大学",
-            "department_name": "具身智能实验室 · 终端服务部",
-            "work_time": ["2024", "至今"],
-            "work_desc": "• 管理 4×A10 GPU 集群，部署 Ollama / vLLM / ComfyUI 推理框架，支撑 LLM+TTS+ASR 多模态模型推理与前端交互全链路交付\n• 整合 Coze Studio、Fay 数字人、DeepSeek 等工具链，搭建端到端 AI 服务栈\n• 规划并讲授「终端基础 + 现代 Web 全栈」技术培训课程，编写运维文档与最佳实践指南\n• 推动实验室技术知识传承与人才梯队建设"
+            "company_name": "上海中侨具身智能研究所",
+            "department_name": "终端服务部 · 部长",
+            "work_time": [
+                "2024",
+                "至今"
+            ],
+            "work_desc": "• 管理 4×A10 GPU 推理集群，部署 ComfyUI / Ollama / vLLM，支撑 LLM + TTS + ASR 多模态推理与前端交互的全链路交付\n• 组建并管理 4 个方向组（Agent / ComfyUI / 服务器 / 知识库）共 31 人，负责分工、周任务设计与验收\n• 主导自研部门任务看板：飞书鉴权、AI 初审（MiniMax 优先、DeepSeek 兜底）、值班签到与按人逾期判定\n• 设计七周梯次课程（终端配置 → Linux / SSH → Web 全栈），配套任务规范与脚本自检，沉淀为部门知识库\n• 运维实验室服务器与对外服务：ComfyUI systemd 托管、OpenList 文件服务、HAProxy 首字节分流与 Cloudflare 通配证书"
         }
     ],
     "skillList": [
         {
-            "skill_name": "AI 全栈能力",
-            "skill_desc": "Hermes Agent（AI 智能体编排与管理）、OpenClaw 个人 AI 助手平台；ComfyUI / SD WebUI / Ollama / vLLM 大模型推理部署，Coze 智能体搭建，n8n 工作流自动化，OpenAI / 通义千问 API 调用"
+            "skill_name": "AI 工程",
+            "skill_desc": "Agent 编排（Hermes / OpenClaw）、多模型接入与降级（MiniMax → DeepSeek）、推理部署（Ollama / vLLM / ComfyUI）、DeepSeek Harness 插件开发；落地过 4×A10 集群与部门级 Agent 流水线"
         },
         {
-            "skill_name": "编程与前端",
-            "skill_desc": "HTML / CSS / JavaScript，TypeScript，React（Shadcn，MagicUI），Vue，Tailwind CSS，Python 脚本与数据处理"
+            "skill_name": "全栈前端",
+            "skill_desc": "Next.js 16 / React 19 / TypeScript / Tailwind v4 / Swiper / Vue / shadcn-ui / Magic UI；交付过个人主页改版与部门任务看板"
         },
         {
-            "skill_name": "工具与运维",
-            "skill_desc": "Git 版本控制，Docker/Podman 容器化，Linux（Ubuntu/Arch），WSL，Windows 效率工具链（WGestures，Quicker，AutoHotkey，PowerToys）"
+            "skill_name": "基础设施与运维",
+            "skill_desc": "Linux（Ubuntu / Arch）、Docker、systemd、HAProxy、Cloudflare DNS-01 通配证书、Tailscale、飞书开放平台；日常运维实验室服务器与内网服务"
         },
         {
             "skill_name": "知识管理与技术写作",
-            "skill_desc": "Notion 体系化知识管理（Dashboard · 账本 · 人脉 · 博客），Notion API 集成开发，技术博客运营（NotionNext + Vercel），AIGC 视觉内容生成"
+            "skill_desc": "Notion API 集成与 NotionNext 博客（26 篇）、部门知识库与任务规范（任务描述管验收、prompt 指挥 Agent 的学习闭环）"
         }
     ],
     "projectList": [
         {
+            "project_name": "部门任务看板",
+            "project_role": "主导设计与开发",
+            "project_time": "2025 — 至今",
+            "project_desc": "面向 31 人、4 个方向组的任务流转系统，替代微信群派活，把提交、审核、逾期与值班收敛到一个看板。",
+            "project_content": "飞书鉴权与成员同步；AI 初审按 MiniMax 优先、DeepSeek 兜底，成员可 30 分钟冷却重跑；值班签到与按人逾期判定（个人截止 = max(任务截止, 加入日 + 7 天)）；附件存储路径校验、AI 预检视图与统计页。"
+        },
+        {
+            "project_name": "个人主页与博客自动化",
+            "project_role": "设计 / 开发 / 运维",
+            "project_time": "2026",
+            "project_desc": "Next.js 16 静态站，六屏整页分页，博客卡片随发布自动更新。",
+            "project_content": "Swiper 纵向分页（滚轮一格一屏、手机与矮屏回落吸附布局）；液态 CTA（画布光雾、主题化焦点环）；Magic UI FlickeringGrid 背景；构建期抓 RSS 与 og:image 生成博客卡片，部署加每日 cron 刷新。"
+        },
+        {
+            "project_name": "DeepSeek Harness 插件生态",
+            "project_role": "开源作者",
+            "project_time": "2026 — 至今",
+            "project_desc": "围绕 DSH 的插件合集与去噪注册表，解决自动更新、原生音视频理解与插件发现三个问题。",
+            "project_content": "dsh-plugin-autoupdate：供应链感知的插件更新器（只升 release 放行的版本、apply 前自动快照、可回滚）；dsh-gemini-av：原生音视频理解工具；awesome-dsh-plugins：开放数据、可筛选的插件注册表。"
+        },
+        {
             "project_name": "个人 AI Agent 生态系统",
             "project_role": "独立搭建与运维",
             "project_time": "2025 — 至今",
-            "project_desc": "搭建并维护以 Hermes Agent 和 OpenClaw 为核心的 AI 个人助手系统，实现跨平台、多终端的 AI 辅助工作流，沉淀 100+ Skills 模块。",
-            "project_content": "配置 Hermes Agent 智能体框架（cron 任务调度、Skills 模块管理、跨会话记忆系统）；搭建 OpenClaw 个人 AI 平台（多通道对接 CLI/飞书/Telegram）；编写自动化运维脚本实现日常健康检查、工作区清理与记忆维护；沉淀百余个 AI 工具链 Skills 技能模块。"
-        },
-        {
-            "project_name": "产研社技术分享",
-            "project_role": "基准部部长",
-            "project_time": "2024 — 至今",
-            "project_desc": "组织社员内部培训 20+ 场，覆盖 AI 工具链、前端开发、效率方法论，推动技术知识传承。",
-            "project_content": "组织社员内部培训与技术交流；分享生产实践经验，沉淀提效方法论；对外开展技术讲座与交流活动。"
-        },
-        {
-            "project_name": "个人技术博客",
-            "project_role": "独立运营",
-            "project_time": "2025 — 至今",
-            "project_desc": "基于 NotionNext（NextJS + Notion API）搭建技术博客，部署于 Vercel，持续输出 AI、效率工具与生产力相关教程。",
-            "project_content": "使用 Notion 作为 CMS，通过 Notion API 实现文章管理与渲染；撰写「AI 带来了什么」「如何提高工作效率」「WSL Arch 配置」「操作系统安装」「正则表达式工具」等技术教程；通过 Notion 数据看板管理文章选题与发布节奏。"
+            "project_desc": "以 Hermes Agent 与 OpenClaw 为核心的 AI 工作台，跨 CLI / 飞书 / Telegram，沉淀 100+ Skills。",
+            "project_content": "Hermes Agent 配置（cron 调度、Skills 模块管理、跨会话记忆）；OpenClaw 多通道接入；自动化运维脚本（健康检查、工作区清理、记忆维护）；Skills 模块沉淀与复用。"
         },
         {
             "project_name": "人工智能学习小组",
-            "project_role": "主要开发负责人",
+            "project_role": "组织者 / 主要开发",
             "project_time": "2024 — 至今",
-            "project_desc": "组织 AI 书籍研读与知识分享，使用 Coze 平台搭建「西瓜书阅读助手」智能体辅助学习。",
-            "project_content": "策划并组织人工智能书籍研读会与分享；使用 Coze 平台搭建「西瓜书阅读助手」智能体；组织与参与多项竞赛，推进成员协作与分工。"
+            "project_desc": "组织 AI 书籍研读与分享，用 Coze 搭「西瓜书阅读助手」辅助学习。",
+            "project_content": "策划并组织人工智能书籍研读会；Coze 平台搭建阅读助手智能体；组织成员参与多项竞赛并推进协作分工。"
         }
     ],
     "workList": [],
     "aboutme": {
-        "aboutme_desc": "具备 AI Agent 框架与大模型部署的完整闭环经验（从 GPU 集群管理到前端应用交付）。擅长将复杂技术问题拆解为可执行方案并推动落地。热爱通过技术写作与开源分享知识。"
+        "aboutme_desc": "带 31 人技术团队，能把一件事从 4×A10 集群上的模型服务一路交付到前端页面。习惯把过程写成规范、脚本与教程，让下一个人不用重新踩坑。做过的系统都在真实使用：部门任务看板、个人主页与博客、开源插件。\n"
     },
     "theme": {
         "color": "#2f5785",
